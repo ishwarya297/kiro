@@ -1,0 +1,8 @@
+# Include base requirements
+-r requirements.txt
+
+# Additional development tools
+pre-commit>=3.4.0
+bandit>=1.7.5
+safety>=2.3.0
+coverage>=7.3.0
